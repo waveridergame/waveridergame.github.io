@@ -1,0 +1,218 @@
+{
+  "site": {
+    "name": "Wave Rider",
+    "domain": "https://waveridergame.github.io",
+    "ga4": "G-NCNT1KSB1L",
+    "gsc": "eQXDDZIL3ojogQVITfnitTkxJvqhfOcIQYF0NDThzvw",
+    "menu": [
+      "casual-games",
+      "adventure-games",
+      "racing-games",
+      "new-games"
+    ],
+    "popular": [
+      "snow-rider",
+      "slope-rider",
+      "crazy-shark",
+      "snow-rider-2",
+      "escape-road-3",
+      "ragdoll-flip"
+    ]
+  },
+  "home": {
+    "name": "Wave Rider",
+    "title": "Wave Rider - Wave Rider",
+    "description": "Experience Wave Rider: The Tropical Survival Sprint! Navigate waterfalls, fly over obstacles, and collect pearls in this high-speed, free online browser game.",
+    "keywords": "wave rider",
+    "iframe": "https://gamea.azgame.io/wave-rider/",
+    "image": "wave-rider.webp",
+    "cover": "wave-rider-cover.webp",
+    "category": "racing-games"
+  },
+  "games": [
+    {
+      "slug": "slope-rider",
+      "name": "Slope Rider",
+      "title": "Slope Rider - Wave Rider",
+      "description": "Slope Rider - Wave Rider",
+      "keywords": "slope rider",
+      "iframe": "https://game.azgame.io/slope-rider/",
+      "image": "slope-rider.webp",
+      "date": "2025-09-19",
+      "category": "racing-games"
+    },
+    {
+      "slug": "snow-rider",
+      "name": "Snow Rider",
+      "title": "Snow Rider - Wave Rider",
+      "description": "Snow Rider - Wave Rider",
+      "keywords": " snow rider",
+      "iframe": "https://itsvijaysingh.github.io/Snow-Rider3D/",
+      "image": "snow-rider.webp",
+      "date": "2025-10-05",
+      "category": "racing-games"
+    },
+    {
+      "slug": "snow-rider-2",
+      "name": "Snow Rider 2",
+      "title": "Snow Rider 2 - Wave Rider",
+      "description": "Snow Rider 2 - Wave Rider",
+      "keywords": "snow rider 2",
+      "iframe": "https://snow-rider-2.1games.io/",
+      "image": "snow-rider-2.webp",
+      "date": "2025-11-14",
+      "category": "racing-games"
+    },
+    {
+      "slug": "wave-road",
+      "name": "Wave Road",
+      "title": "Wave Road - Wave Rider",
+      "description": "Wave Road - Wave Rider",
+      "keywords": "wave road",
+      "iframe": "https://game.azgame.io/wave-road/",
+      "image": "wave-road.webp",
+      "date": "2025-08-04",
+      "category": "casual-games"
+    },
+    {
+      "slug": "ragdoll-flip",
+      "name": "Ragdoll Flip",
+      "title": "Ragdoll Flip - Wave Rider",
+      "description": "Ragdoll Flip - Wave Rider",
+      "keywords": "ragdoll flip",
+      "iframe": "https://gamea.azgame.io/ragdoll-flip/",
+      "image": "ragdoll-flip.webp",
+      "date": "2026-02-25",
+      "category": "casual-games"
+    },
+    {
+      "slug": "space-waves",
+      "name": "Space Waves",
+      "title": "Space Waves - Wave Rider",
+      "description": "Space Waves - Wave Rider",
+      "keywords": "space waves",
+      "iframe": "https://marblerun-3d.github.io/game/spacewave/",
+      "image": "space-waves.webp",
+      "date": "2026-02-25",
+      "category": "casual-games"
+    },
+    {
+      "slug": "skip-it",
+      "name": "Skip It!",
+      "title": "Skip It! - Wave Rider",
+      "description": "Skip It! - Wave Rider",
+      "keywords": "skip it!",
+      "iframe": "https://gamea.azgame.io/skip-it/",
+      "image": "skip-it.webp",
+      "date": "2026-03-06",
+      "category": "casual-games"
+    },
+    {
+      "slug": "crazy-shark",
+      "name": "Crazy Shark",
+      "title": "Crazy Shark - Wave Rider",
+      "description": "Crazy Shark - Wave Rider",
+      "keywords": "crazy shark",
+      "iframe": "https://gamea.azgame.io/crazy-shark/",
+      "image": "crazy-shark.webp",
+      "date": "2026-03-06",
+      "category": "adventure-games"
+    },
+    {
+      "slug": "escape-road-3",
+      "name": "Escape Road 3",
+      "title": "Escape Road 3 - Wave Rider",
+      "description": "Escape Road 3 - Wave Rider",
+      "keywords": "escape road 3",
+      "iframe": "https://gamea.azgame.io/escape-road-3/",
+      "image": "escape-road-3.webp",
+      "date": "2026-04-17",
+      "category": "racing-games"
+    },
+    {
+      "slug": "wacky-steps",
+      "name": "Wacky Steps",
+      "title": "Wacky Steps - Wave Rider",
+      "description": "Wacky Steps - Wave Rider",
+      "keywords": "wacky steps",
+      "iframe": "https://gamea.azgame.io/wacky-steps/",
+      "image": "wacky-steps.webp",
+      "date": "2026-04-17",
+      "category": "casual-games"
+    },
+    {
+      "slug": "slope-rider-city",
+      "name": "Slope Rider City",
+      "title": "Slope Rider City - Wave Rider",
+      "description": "Slope Rider City is an endless sled runner in a snowy city. Steer past cars, cranes and sinkholes, grab power-ups and use gift boxes on 25 sleds as the speed climbs.",
+      "keywords": "slope rider city",
+      "iframe": "https://gamea.azgame.io/slope-rider-city/",
+      "image": "slope-rider-city.webp",
+      "date": "2026-12-16",
+      "category": "racing-games"
+    },
+    {
+      "slug": "curryillion",
+      "name": "Curryillion",
+      "title": "Curryillion - Wave Rider",
+      "description": "Curryillion is a daily sports trivia game. Name a right answer in 25 seconds, and the rarer your pick, the more points you score. Play 7 prompts daily or Shot Clock.",
+      "keywords": "curryillion",
+      "iframe": "https://theballknowledge.io/",
+      "image": "curryillion.webp",
+      "date": "2026-12-16",
+      "category": "casual-games"
+    },
+    {
+      "slug": "bayday-io",
+      "name": "BayDay.io",
+      "title": "BayDay.io - Wave Rider",
+      "description": "BayDay.io is an open-world action game set in Tel Aviv. Escape a chase, then drive, fly and explore the city, take side jobs, buy cars, or join other players online.",
+      "keywords": "bayday.io, bayday",
+      "iframe": "https://bayday.io/",
+      "image": "bayday-io.webp",
+      "date": "2026-12-16",
+      "category": "adventure-games"
+    },
+    {
+      "slug": "krillion-unlimited",
+      "name": "Krillion Unlimited",
+      "title": "Krillion Unlimited - Wave Rider",
+      "description": "Krillion Unlimited is a rare-answer trivia game with no daily limit. Type uncommon answers to sink your krill deep in Classic, Endless, live rooms or 1 vs 1 matches.",
+      "keywords": "krillion unlimited",
+      "iframe": "https://playdaily.org/krillion",
+      "image": "krillion-unlimited.webp",
+      "date": "2026-12-16",
+      "category": "casual-games"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "casual-games",
+      "name": "Casual Games",
+      "title": "Casual Games - Play Quick Fun Games on Wave Rider",
+      "description": "Play casual games on Wave Rider: fast reflex rounds in Wave Road and Skip It!, wobbly physics in Wacky Steps and Ragdoll Flip, and rare-answer trivia in Curryillion.",
+      "keywords": "casual games"
+    },
+    {
+      "slug": "adventure-games",
+      "name": "Adventure Games",
+      "title": "Adventure Games - Explore and Play on Wave Rider",
+      "description": "Play adventure games on Wave Rider. Explore an open city in BayDay.io, or start as a small shark in Crazy Shark and eat your way up to bigger prey in the deep ocean.",
+      "keywords": "adventure games"
+    },
+    {
+      "slug": "racing-games",
+      "name": "Racing Games",
+      "title": "Racing Games - Surf, Sled and Drive on Wave Rider",
+      "description": "Play racing games on Wave Rider. Surf in Wave Rider, sled down snowy hills in Snow Rider and Slope Rider, dodge city traffic in Slope Rider City, or outrun the cops.",
+      "keywords": "racing games"
+    }
+  ],
+  "new_games": {
+    "slug": "new-games",
+    "name": "New Games",
+    "title": "New Games - Latest Games Added to Wave Rider",
+    "description": "See the new games on Wave Rider, with the latest racing, casual and adventure titles listed first. Check back often for fresh additions, then pick one to play today.",
+    "keywords": "new games"
+  }
+}
